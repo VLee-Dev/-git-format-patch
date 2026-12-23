@@ -7,3 +7,6 @@ function xinChao(ten) {
 function tru(a, b) {
   return a - b;
 }
+function nhan(a, b) {
+  return a * b;
+}
